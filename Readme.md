@@ -1,6 +1,8 @@
-# Website Portofolio — Muhammad Fhanus Meitama Putra
+# Website Portofolio 
 
-Website portofolio pribadi yang dibuat untuk memenuhi **Soal 2: Studi Kasus I (GDGOC UNSRI)**. Website ini menampilkan profil singkat, pengalaman organisasi, keahlian teknis, proyek pilihan, dan informasi kontak dalam tampilan yang bersih serta responsif.
+Demo : https://website-protofolio-xi.vercel.app/
+
+Website portofolio pribadi. Website ini menampilkan profil singkat, pengalaman organisasi, keahlian teknis, proyek pilihan, dan informasi kontak dalam tampilan yang bersih serta responsif.
 
 ## Fitur Utama
 - **Struktur HTML Semantik & Aksesibel**: Menggunakan tag semantik (`header`, `nav`, `main`, `section`, `article`, `figure`, `footer`) beserta atribut ARIA.
